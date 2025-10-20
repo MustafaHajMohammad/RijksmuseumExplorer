@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7BFB514A2EA6EDB200202C5E /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFB51492EA6EDB200202C5E /* Model.swift */; };
+		7BFB514C2EA6EDFB00202C5E /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFB514B2EA6EDFB00202C5E /* ViewModel.swift */; };
+		7BFB514E2EA6EE2B00202C5E /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFB514D2EA6EE2B00202C5E /* APIService.swift */; };
+		7BFB51502EA6EE6400202C5E /* ArtObjectsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFB514F2EA6EE6400202C5E /* ArtObjectsListView.swift */; };
+		7BFB51522EA6EE9100202C5E /* ArtObjectDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFB51512EA6EE9100202C5E /* ArtObjectDetailView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		7BFB512D2EA6EC2E00202C5E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +35,11 @@
 		7BFB511F2EA6EC2A00202C5E /* RijksmuseumExplorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RijksmuseumExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7BFB512C2EA6EC2E00202C5E /* RijksmuseumExplorerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RijksmuseumExplorerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7BFB51362EA6EC2E00202C5E /* RijksmuseumExplorerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RijksmuseumExplorerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7BFB51492EA6EDB200202C5E /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		7BFB514B2EA6EDFB00202C5E /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		7BFB514D2EA6EE2B00202C5E /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		7BFB514F2EA6EE6400202C5E /* ArtObjectsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtObjectsListView.swift; sourceTree = "<group>"; };
+		7BFB51512EA6EE9100202C5E /* ArtObjectDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtObjectDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +88,11 @@
 		7BFB51162EA6EC2A00202C5E = {
 			isa = PBXGroup;
 			children = (
+				7BFB51512EA6EE9100202C5E /* ArtObjectDetailView.swift */,
+				7BFB514F2EA6EE6400202C5E /* ArtObjectsListView.swift */,
+				7BFB514D2EA6EE2B00202C5E /* APIService.swift */,
+				7BFB514B2EA6EDFB00202C5E /* ViewModel.swift */,
+				7BFB51492EA6EDB200202C5E /* Model.swift */,
 				7BFB51212EA6EC2A00202C5E /* RijksmuseumExplorer */,
 				7BFB512F2EA6EC2E00202C5E /* RijksmuseumExplorerTests */,
 				7BFB51392EA6EC2E00202C5E /* RijksmuseumExplorerUITests */,
@@ -236,6 +254,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7BFB514A2EA6EDB200202C5E /* Model.swift in Sources */,
+				7BFB514E2EA6EE2B00202C5E /* APIService.swift in Sources */,
+				7BFB51502EA6EE6400202C5E /* ArtObjectsListView.swift in Sources */,
+				7BFB51522EA6EE9100202C5E /* ArtObjectDetailView.swift in Sources */,
+				7BFB514C2EA6EDFB00202C5E /* ViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
